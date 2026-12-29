@@ -8,7 +8,7 @@
 f:I[68027,[],"default"]
 :HL["/_next/static/chunks/40d9104579f38901.css","style"]
 :HL["/_next/static/media/83afe278b6a6bb3c-s.p.db206357.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-0:{"P":null,"b":"iElp1N0GuUT5H-9JQ62jz","c":["",""],"q":"","i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/40d9104579f38901.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/78c0d2861d5d3362.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1f888931e4e688fd.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/246494a74b23aaae.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"de","children":["$","body",null,{"className":"min-h-screen bg-background font-sans antialiased m-auto dark:bg-[rgb(18,18,18)] inter_dd475d0c-module__9A3jha__variable","children":[["$","$L2",null,{"children":[["$","$L3",null,{}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L6",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"mt-8 md:mt-16 lg:px-16 md:pt-16 bg-sky-800","children":["$","div",null,{"className":"container mx-auto flex flex-col justify-between pt-8 md:pt-0","children":[["$","div",null,{"className":"grid grid-cols-1 lg:grid-cols-3 xl:grid-cols-4 lg:gap-32 text-md lg:text-lg","children":[["$","div",null,{"id":"affiliate","className":"text-[rgb(250,250,250)] xl:col-span-2 pb-12","children":[["$","h2",null,{"className":"font-sans font-bold text-2xl md:text-3xl pb-6","children":"Affiliate-Links / -Codes"}],["$","p",null,{"className":"pb-4","children":[["$","span",null,{"children":"Links und Codes, über die ihr bei Abos oder Bestellungen sparen könnt. Mehr Informationen hierzu findet ihr auf meiner "}],["$","$L7",null,{"href":"/gutscheine","className":"font-bold hover:text-sky-300 underline","children":"Gutscheinseite"}],"."]}],["$","ul",null,{"children":[["$","li","ANTJESBEAUTY20",{"className":"pb-4","children":[["$","$L7",null,{"href":"/gutschein/wild","className":"underline font-bold hover:text-sky-300","children":"Wild"}],"*",["$","p",null,{"children":"Mit meinem Code ANTJESBEAUTY20 spart ihr 20% auf eure Bestellung."}]]}],["$","li","LFDEANTJE",{"className":"pb-4","children":[["$","$L7",null,{"href":"/gutschein/lookfantastic","className":"underline font-bold hover:text-sky-300","children":"LOOKFANTASTIC"}],"*",["$","p",null,{"children":"Mit meinem Code LFDEANTJE spart ihr bis zu 20% auf eure Bestellung."}]]}],["$","li","ANTWERELD22",{"className":"pb-4","children":[["$","$L7",null,{"href":"/gutschein/yesstyle","className":"underline font-bold hover:text-sky-300","children":"YESSTYLE"}],"*",["$","p",null,{"children":"Mit meinem Code ANTWERELD22 könnt ihr bei euren Bestellungen sparen."}]]}],["$","li","0417547812",{"className":"pb-4","children":[["$","$L7",null,{"href":"/gutschein/larise","className":"underline font-bold hover:text-sky-300","children":"L'ARISÉ"}],"*",["$","p",null,{"children":"Mit meinem Code 0417547812 erhalten wir beide einen Gutschein im Wert von 10€, wenn ihr ihn bei eurer Bestellung eingebt."}]]}],["$","li","ANTJE-IMDQB",{"className":"pb-4","children":[["$","$L7",null,{"href":"/gutschein/ava-and-may","className":"underline font-bold hover:text-sky-300","children":"ava & may"}],"*",["$","p",null,{"children":"Mit meinem Code ANTJE-IMDQB erhalten Neukunden einen 40%-Rabattcode."}]]}]]}]]}],["$","div",null,{"className":"text-[rgb(250,250,250)] pb-16","children":[["$","h2",null,{"className":"font-sans font-bold text-2xl md:text-3xl pb-6","children":"Navigation"}],["$","ul",null,{"children":[["$","li",null,{"className":"pb-4 font-bold","children":["$","$L7",null,{"href":"/","className":"hover:text-sky-300","children":"Home"}]}],["$","li",null,{"className":"pb-4 font-bold","children":["$","$L7",null,{"href":"/videos","className":"hover:text-sky-300","children":"Videos"}]}],["$","li",null,{"className":"pb-4 font-bold","children":["$","$L7",null,{"href":"/blog","className":"hover:text-sky-300","children":"Blog"}]}],["$","li",null,{"className":"pb-4 font-bold","children":["$","$L7",null,{"href":"/ueber-mich","className":"hover:text-sky-300","children":"Über mich"}]}],["$","li",null,{"className":"font-bold","children":["$","$L7",null,{"href":"/impressum","className":"hover:text-sky-300","children":"Impressum"}]}]]}],["$","h2",null,{"className":"font-sans font-bold text-2xl md:text-3xl pb-6 pt-16","children":"Datenschutz"}],"$L8"]}],"$L9"]}],"$La","$Lb"]}]}]]}],"$Lc"]}]}]]}],{"children":["$Ld",{},null,false,false]},null,false,false],"$Le",false]],"m":"$undefined","G":["$f",[]],"S":true}
+0:{"P":null,"b":"ZrslXWyu-YoKoMA-3Rfhv","c":["",""],"q":"","i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/40d9104579f38901.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/78c0d2861d5d3362.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1f888931e4e688fd.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/246494a74b23aaae.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"de","children":["$","body",null,{"className":"min-h-screen bg-background font-sans antialiased m-auto dark:bg-[rgb(18,18,18)] inter_dd475d0c-module__9A3jha__variable","children":[["$","$L2",null,{"children":[["$","$L3",null,{}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L6",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"mt-8 md:mt-16 lg:px-16 md:pt-16 bg-sky-800","children":["$","div",null,{"className":"container mx-auto flex flex-col justify-between pt-8 md:pt-0","children":[["$","div",null,{"className":"grid grid-cols-1 lg:grid-cols-3 xl:grid-cols-4 lg:gap-32 text-md lg:text-lg","children":[["$","div",null,{"id":"affiliate","className":"text-[rgb(250,250,250)] xl:col-span-2 pb-12","children":[["$","h2",null,{"className":"font-sans font-bold text-2xl md:text-3xl pb-6","children":"Affiliate-Links / -Codes"}],["$","p",null,{"className":"pb-4","children":[["$","span",null,{"children":"Links und Codes, über die ihr bei Abos oder Bestellungen sparen könnt. Mehr Informationen hierzu findet ihr auf meiner "}],["$","$L7",null,{"href":"/gutscheine","className":"font-bold hover:text-sky-300 underline","children":"Gutscheinseite"}],"."]}],["$","ul",null,{"children":[["$","li","ANTJESBEAUTY20",{"className":"pb-4","children":[["$","$L7",null,{"href":"/gutschein/wild","className":"underline font-bold hover:text-sky-300","children":"Wild"}],"*",["$","p",null,{"children":"Mit meinem Code ANTJESBEAUTY20 spart ihr 20% auf eure Bestellung."}]]}],["$","li","LFDEANTJE",{"className":"pb-4","children":[["$","$L7",null,{"href":"/gutschein/lookfantastic","className":"underline font-bold hover:text-sky-300","children":"LOOKFANTASTIC"}],"*",["$","p",null,{"children":"Mit meinem Code LFDEANTJE spart ihr bis zu 20% auf eure Bestellung."}]]}],["$","li","ANTWERELD22",{"className":"pb-4","children":[["$","$L7",null,{"href":"/gutschein/yesstyle","className":"underline font-bold hover:text-sky-300","children":"YESSTYLE"}],"*",["$","p",null,{"children":"Mit meinem Code ANTWERELD22 könnt ihr bei euren Bestellungen sparen."}]]}],["$","li","0417547812",{"className":"pb-4","children":[["$","$L7",null,{"href":"/gutschein/larise","className":"underline font-bold hover:text-sky-300","children":"L'ARISÉ"}],"*",["$","p",null,{"children":"Mit meinem Code 0417547812 erhalten wir beide einen Gutschein im Wert von 10€, wenn ihr ihn bei eurer Bestellung eingebt."}]]}],["$","li","ANTJE-IMDQB",{"className":"pb-4","children":[["$","$L7",null,{"href":"/gutschein/ava-and-may","className":"underline font-bold hover:text-sky-300","children":"ava & may"}],"*",["$","p",null,{"children":"Mit meinem Code ANTJE-IMDQB erhalten Neukunden einen 40%-Rabattcode."}]]}]]}]]}],["$","div",null,{"className":"text-[rgb(250,250,250)] pb-16","children":[["$","h2",null,{"className":"font-sans font-bold text-2xl md:text-3xl pb-6","children":"Navigation"}],["$","ul",null,{"children":[["$","li",null,{"className":"pb-4 font-bold","children":["$","$L7",null,{"href":"/","className":"hover:text-sky-300","children":"Home"}]}],["$","li",null,{"className":"pb-4 font-bold","children":["$","$L7",null,{"href":"/videos","className":"hover:text-sky-300","children":"Videos"}]}],["$","li",null,{"className":"pb-4 font-bold","children":["$","$L7",null,{"href":"/blog","className":"hover:text-sky-300","children":"Blog"}]}],["$","li",null,{"className":"pb-4 font-bold","children":["$","$L7",null,{"href":"/ueber-mich","className":"hover:text-sky-300","children":"Über mich"}]}],["$","li",null,{"className":"font-bold","children":["$","$L7",null,{"href":"/impressum","className":"hover:text-sky-300","children":"Impressum"}]}]]}],["$","h2",null,{"className":"font-sans font-bold text-2xl md:text-3xl pb-6 pt-16","children":"Datenschutz"}],"$L8"]}],"$L9"]}],"$La","$Lb"]}]}]]}],"$Lc"]}]}]]}],{"children":["$Ld",{},null,false,false]},null,false,false],"$Le",false]],"m":"$undefined","G":["$f",[]],"S":true}
 10:I[25169,["/_next/static/chunks/78c0d2861d5d3362.js","/_next/static/chunks/1f888931e4e688fd.js","/_next/static/chunks/246494a74b23aaae.js"],"DarkModeToggle"]
 11:I[75054,["/_next/static/chunks/78c0d2861d5d3362.js","/_next/static/chunks/1f888931e4e688fd.js","/_next/static/chunks/246494a74b23aaae.js"],"default"]
 13:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"OutletBoundary"]
@@ -28,7 +28,80 @@ e:["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","di
 1b:["$","p",null,{"className":"text-8xl sm:text-9xl","children":["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 448 512","children":["$undefined",[["$","path","0",{"d":"M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z","children":[]}]]],"className":"$undefined","style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]}]
 1c:["$","p",null,{"className":"md:mt-5 text-xl sm:text-2xl md:text-3xl","children":"Instagram"}]
 1d:["$","div",null,{"className":"w-full bg-muted justify-center border-2 py-6 md:p-8","children":["$","div",null,{"className":"container mx-auto px-5 sm:flex sm:flex-row","children":[["$","div",null,{"className":"relative h-40 md:h-72 w-40 min-w-40 md:min-w-48 rounded-3xl overflow-hidden mx-auto sm:mx-0","children":["$","$L1f",null,{"alt":"Nahaufnahme von Antje","className":"object-cover","src":"https://imagedelivery.net/lLmNeOP7HXG0OqaG97wimw/8d981ef2-2e57-410d-b345-7f2d34d9eb90/4c8d1c43-6433-478e-9736-ccd46ddf224a.webp/public","fill":true}]}],["$","div",null,{"className":"pt-8 sm:pt-0 sm:pl-8 break-words","children":[["$","h1",null,{"className":"text-xl md:text-3xl font-bold pb-5","children":"Herzlich willkommen, meine Süßen! 💕"}],["$","div",null,{"className":"prose prose-sm sm:prose-md md:prose-lg w-full max-w-full dark:prose-invert","children":[["$","p","p-0",{"children":"Hier auf meiner Webseite findet Ihr meinen Blog und eine Übersicht, auf welchen Social-Media-Kanälen Ihr mich finden könnt."}],"\n",["$","p","p-1",{"children":["Entdeckt u.a. spannende Inhalte aus meinen Social-Media-Kanälen, die sich rund um die Themen ",["$","strong","strong-0",{"children":"Bücher"}],", ",["$","strong","strong-1",{"children":"Beauty"}]," und ",["$","strong","strong-2",{"children":"Lifestyle"}]," drehen! Lasst uns gemeinsam über Bücher diskutieren, von Beautyboxen überraschen und eine Auszeit vom Alltag genießen.\nHier findet ihr alles, was mir Freude bereitet - und ich hoffe, es bereitet auch euch Freude! 😊"]}],"\n",["$","p","p-2",{"children":["Wenn ihr mehr über mich erfahren möchtet, schaut auf meiner ",["$","a","a-0",{"href":"/ueber-mich","children":"Über mich-Seite"}]," vorbei. Weitere Informationen zu meinem Content findet ihr in meinem ",["$","a","a-1",{"href":"/blog/willkommen-in-antjes-wereld","children":"Willkommen-Blogbeitrag"}]]}]]}]]}]]}]}]
-20:T9d5,10 Bücher wollte ich 2026 unbedingt lesen. Aber wie viele davon habe ich tatsächlich geschafft? 📚
+20:T9be,🏆 Herzlich willkommen zu meinen ganz persönlichen Book Awards 2026!
+
+Welches Buch hat mich emotional völlig zerstört? Wer ist mein Bookboyfriend des Jahres und welches Buch würde ich niemals in der Öffentlichkeit lesen? 😅
+
+Ich vergebe meine ganz persönlichen Awards, verrate euch meine Top 5 und küre natürlich auch mein Buch des Jahres!
+
+💬 Welches Buch ist euer Jahreshighlight 2026? Und welche Kategorie würdet ihr noch ergänzen?
+
+Wenn euch das Video gefällt, freue ich mich über einen Daumen nach oben und ein kostenloses Abo. ❤️
+
+━━━━━━━━━━━━━━━━━━
+
+🐉 Entdecke dracome
+
+Deine Bücher. Deine Regale. Deine Welt.
+
+📚 https://dracome.social
+🦋 https://bsky.app/profile/dracome.social
+
+━━━━━━━━━━━━━━━━━━
+
+✨ Hier findet ihr mich auch
+
+📸 Instagram
+https://www.instagram.com/antjeswereld/
+
+🦋 Bluesky
+https://bsky.app/profile/antjeswereld.de
+
+🌐 Mein Blog
+https://www.antjeswereld.de/
+
+━━━━━━━━━━━━━━━━━━
+
+Viel Spaß beim Anschauen!
+Eure Antje ❤️
+
+---
+
+🖤 Kanalmitgliedschaft
+Wenn ihr meinen Kanal zusätzlich unterstützen möchtet, könnt ihr Kanalmitglied werden und euch exklusive Vorteile sichern:
+
+https://www.youtube.com/channel/UCDym9OJCRgtQcHgrXm8lPdA/join
+
+📱 Hier findet ihr mich auch
+Instagram – Bücher:  
+https://www.instagram.com/antjeswereld/
+
+Instagram – Beauty &amp; mehr:
+https://www.instagram.com/antjesbeautywereld/
+
+🛍️ Rabattcodes &amp; Links
+Hier findet ihr meine aktuellen Rabattcodes und Links, mit denen ihr bei euren Bestellungen sparen könnt. Bitte beachtet, dass sich Rabattaktionen und Konditionen ändern können.
+
+Unholy Publishing  
+https://i.refs.cc/OX03sQYW  
+10 % Rabatt für euch *
+
+Purish  
+https://purish.com/?ref=antjesbeautywereld&amp;utm_campaign=antjesbeautywereld&amp;utm_content=&amp;utm_medium=affiliates&amp;utm_source=goaffpro&amp;utm_term=7861098 *
+
+YesStyle
+https://ystyle.co/kYQ9  
+Rabattcode: ANTWERELD22 *
+
+📢 Werbung &amp; Transparenz
+
+Werbehinweis: In meinen Videos können Produkte und Marken gezeigt oder genannt werden. Eine entsprechende Werbekennzeichnung erfolgt, wenn sie erforderlich ist.
+
+Affiliate-Links (*):  Einige der verlinkten Shops verwenden Affiliate-Links. Wenn ihr darüber bestellt, erhalte ich möglicherweise eine kleine Provision. Für euch entstehen dadurch keine zusätzlichen Kosten.
+
+Ob und wo ihr etwas kauft, entscheidet ihr natürlich selbst.1e:["$","div",null,{"className":"container mx-auto pt-16 px-2 sm:px-5","children":[["$","h1",null,{"className":"text-xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-center pb-12 lg:pb-16","children":"Kürzlich veröffentlichte Video-Beiträge"}],["$","div",null,{"className":"grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-10 justify-items-center","children":[["$","div","TmVTGsqQqxc",{"className":"w-full max-w-96 shadow-md shadow-gray-400 dark:shadow-gray-600 justify-self-center lg:justify-self-end xl:justify-self-center","children":[["$","$L7",null,{"href":"https://www.youtube.com/watch?v=TmVTGsqQqxc","target":"_blank","children":["$","div",null,{"className":"overflow-hidden w-full h-48 relative","children":["$","$L1f",null,{"src":"https://i.ytimg.com/vi/TmVTGsqQqxc/hqdefault.jpg","alt":"YouTube-Video vom Kanal @antjeswereld mit dem Titel Warum ich so oft allein auf Konzerte gehe ❤️","className":"h-full min-h-full min-w-full object-cover object-center","fill":true}]}]}],["$","div",null,{"className":"grid grid-cols-1 gap-3 md:col-span-2 bg-muted p-6 relative","children":[["$","h2",null,{"className":"font-sans font-bold text-primary h-16","children":["$","$L7",null,{"href":"https://www.youtube.com/watch?v=TmVTGsqQqxc","className":"transition-color no-underline font-bold text-lg line-clamp-2 hover:text-sky-800","dangerouslySetInnerHTML":{"__html":"Warum ich so oft allein auf Konzerte gehe ❤️"},"target":"_blank"}]}],["$","p",null,{"className":"prose tracking-tighter text-muted-foreground text-sm","children":"29. Dezember 2026"}],["$","p",null,{"className":"h-[4.5rem] bg-muted prose prose-sm line-clamp-4 dark:prose-invert","dangerouslySetInnerHTML":{"__html":"Ich gehe oft allein auf Konzerte. Manchmal saß ich wirklich ganz allein da. Einsam gefühlt habe ich mich trotzdem nicht. Wie ist das bei euch – geht ihr auch allein auf Konzerte?\n#AlleinAufsKonzert #Konzertliebe #Shorts"}}]]}]]}],["$","div","jzNQimQQw58",{"className":"w-full max-w-96 shadow-md shadow-gray-400 dark:shadow-gray-600 justify-self-center lg:justify-self-start xl:justify-self-center","children":[["$","$L7",null,{"href":"https://www.youtube.com/watch?v=jzNQimQQw58","target":"_blank","children":["$","div",null,{"className":"overflow-hidden w-full h-48 relative","children":["$","$L1f",null,{"src":"https://i.ytimg.com/vi/jzNQimQQw58/hqdefault.jpg","alt":"YouTube-Video vom Kanal @antjeswereld mit dem Titel 🏆 Book Awards 2026 – Von Red Flags bis zum emotionalen Totalschaden! #holidayswithyoutube","className":"h-full min-h-full min-w-full object-cover object-center","fill":true}]}]}],["$","div",null,{"className":"grid grid-cols-1 gap-3 md:col-span-2 bg-muted p-6 relative","children":[["$","h2",null,{"className":"font-sans font-bold text-primary h-16","children":["$","$L7",null,{"href":"https://www.youtube.com/watch?v=jzNQimQQw58","className":"transition-color no-underline font-bold text-lg line-clamp-2 hover:text-sky-800","dangerouslySetInnerHTML":{"__html":"🏆 Book Awards 2026 – Von Red Flags bis zum emotionalen Totalschaden! #holidayswithyoutube"},"target":"_blank"}]}],["$","p",null,{"className":"prose tracking-tighter text-muted-foreground text-sm","children":"29. Dezember 2026"}],["$","p",null,{"className":"h-[4.5rem] bg-muted prose prose-sm line-clamp-4 dark:prose-invert","dangerouslySetInnerHTML":{"__html":"$20"}}]]}]]}],"$L21","$L22"]}],"$L23","$L24","$@25"]}]
+21:["$","div","sBdG8Mfsjro",{"className":"w-full max-w-96 shadow-md shadow-gray-400 dark:shadow-gray-600 justify-self-center lg:justify-self-end xl:justify-self-center","children":[["$","$L7",null,{"href":"https://www.youtube.com/watch?v=sBdG8Mfsjro","target":"_blank","children":["$","div",null,{"className":"overflow-hidden w-full h-48 relative","children":["$","$L1f",null,{"src":"https://i.ytimg.com/vi/sBdG8Mfsjro/hqdefault.jpg","alt":"YouTube-Video vom Kanal @antjeswereld mit dem Titel Louis Tomlinson in Amsterdam – warum ich meinen Platz vorne aufgegeben habe","className":"h-full min-h-full min-w-full object-cover object-center","fill":true}]}]}],["$","div",null,{"className":"grid grid-cols-1 gap-3 md:col-span-2 bg-muted p-6 relative","children":[["$","h2",null,{"className":"font-sans font-bold text-primary h-16","children":["$","$L7",null,{"href":"https://www.youtube.com/watch?v=sBdG8Mfsjro","className":"transition-color no-underline font-bold text-lg line-clamp-2 hover:text-sky-800","dangerouslySetInnerHTML":{"__html":"Louis Tomlinson in Amsterdam – warum ich meinen Platz vorne aufgegeben habe"},"target":"_blank"}]}],["$","p",null,{"className":"prose tracking-tighter text-muted-foreground text-sm","children":"28. Dezember 2026"}],["$","p",null,{"className":"h-[4.5rem] bg-muted prose prose-sm line-clamp-4 dark:prose-invert","dangerouslySetInnerHTML":{"__html":"Mit meinen 1,65 m habe ich vorne vor allem die Leute vor mir gesehen. 😅 Wo steht ihr am liebsten?\n#LouisTomlinson #Amsterdam #Konzertjahr2026 #Shorts"}}]]}]]}]
+26:T9d5,10 Bücher wollte ich 2026 unbedingt lesen. Aber wie viele davon habe ich tatsächlich geschafft? 📚
 
 Es wird Zeit, Bilanz zu ziehen! Welche Bücher habe ich gelesen, welche warten immer noch auf meinem SuB und wie erfolgreich war meine Challenge wirklich?
 
@@ -97,91 +170,8 @@ Werbehinweis: In meinen Videos können Produkte und Marken gezeigt oder genannt 
 
 Affiliate-Links (*):  Einige der verlinkten Shops verwenden Affiliate-Links. Wenn ihr darüber bestellt, erhalte ich möglicherweise eine kleine Provision. Für euch entstehen dadurch keine zusätzlichen Kosten.
 
-Ob und wo ihr etwas kauft, entscheidet ihr natürlich selbst.1e:["$","div",null,{"className":"container mx-auto pt-16 px-2 sm:px-5","children":[["$","h1",null,{"className":"text-xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-center pb-12 lg:pb-16","children":"Kürzlich veröffentlichte Video-Beiträge"}],["$","div",null,{"className":"grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-10 justify-items-center","children":[["$","div","sBdG8Mfsjro",{"className":"w-full max-w-96 shadow-md shadow-gray-400 dark:shadow-gray-600 justify-self-center lg:justify-self-end xl:justify-self-center","children":[["$","$L7",null,{"href":"https://www.youtube.com/watch?v=sBdG8Mfsjro","target":"_blank","children":["$","div",null,{"className":"overflow-hidden w-full h-48 relative","children":["$","$L1f",null,{"src":"https://i.ytimg.com/vi/sBdG8Mfsjro/hqdefault.jpg","alt":"YouTube-Video vom Kanal @antjeswereld mit dem Titel Louis Tomlinson in Amsterdam – warum ich meinen Platz vorne aufgegeben habe","className":"h-full min-h-full min-w-full object-cover object-center","fill":true}]}]}],["$","div",null,{"className":"grid grid-cols-1 gap-3 md:col-span-2 bg-muted p-6 relative","children":[["$","h2",null,{"className":"font-sans font-bold text-primary h-16","children":["$","$L7",null,{"href":"https://www.youtube.com/watch?v=sBdG8Mfsjro","className":"transition-color no-underline font-bold text-lg line-clamp-2 hover:text-sky-800","dangerouslySetInnerHTML":{"__html":"Louis Tomlinson in Amsterdam – warum ich meinen Platz vorne aufgegeben habe"},"target":"_blank"}]}],["$","p",null,{"className":"prose tracking-tighter text-muted-foreground text-sm","children":"28. Dezember 2026"}],["$","p",null,{"className":"h-[4.5rem] bg-muted prose prose-sm line-clamp-4 dark:prose-invert","dangerouslySetInnerHTML":{"__html":"Mit meinen 1,65 m habe ich vorne vor allem die Leute vor mir gesehen. 😅 Wo steht ihr am liebsten?\n#LouisTomlinson #Amsterdam #Konzertjahr2026 #Shorts"}}]]}]]}],["$","div","o2YH2pOXOI0",{"className":"w-full max-w-96 shadow-md shadow-gray-400 dark:shadow-gray-600 justify-self-center lg:justify-self-start xl:justify-self-center","children":[["$","$L7",null,{"href":"https://www.youtube.com/watch?v=o2YH2pOXOI0","target":"_blank","children":["$","div",null,{"className":"overflow-hidden w-full h-48 relative","children":["$","$L1f",null,{"src":"https://i.ytimg.com/vi/o2YH2pOXOI0/hqdefault.jpg","alt":"YouTube-Video vom Kanal @antjeswereld mit dem Titel 10 Bücher für 2026 – Wie viele habe ich geschafft? 📚 #holidayswithyoutube","className":"h-full min-h-full min-w-full object-cover object-center","fill":true}]}]}],["$","div",null,{"className":"grid grid-cols-1 gap-3 md:col-span-2 bg-muted p-6 relative","children":[["$","h2",null,{"className":"font-sans font-bold text-primary h-16","children":["$","$L7",null,{"href":"https://www.youtube.com/watch?v=o2YH2pOXOI0","className":"transition-color no-underline font-bold text-lg line-clamp-2 hover:text-sky-800","dangerouslySetInnerHTML":{"__html":"10 Bücher für 2026 – Wie viele habe ich geschafft? 📚 #holidayswithyoutube"},"target":"_blank"}]}],["$","p",null,{"className":"prose tracking-tighter text-muted-foreground text-sm","children":"28. Dezember 2026"}],["$","p",null,{"className":"h-[4.5rem] bg-muted prose prose-sm line-clamp-4 dark:prose-invert","dangerouslySetInnerHTML":{"__html":"$20"}}]]}]]}],"$L21","$L22"]}],"$L23","$L24","$@25"]}]
-21:["$","div","IO5KoE8lKJ0",{"className":"w-full max-w-96 shadow-md shadow-gray-400 dark:shadow-gray-600 justify-self-center lg:justify-self-end xl:justify-self-center","children":[["$","$L7",null,{"href":"https://www.youtube.com/watch?v=IO5KoE8lKJ0","target":"_blank","children":["$","div",null,{"className":"overflow-hidden w-full h-48 relative","children":["$","$L1f",null,{"src":"https://i.ytimg.com/vi/IO5KoE8lKJ0/hqdefault.jpg","alt":"YouTube-Video vom Kanal @antjeswereld mit dem Titel Was bekommt man für ein 500-€-Ticket bei den Backstreet Boys?","className":"h-full min-h-full min-w-full object-cover object-center","fill":true}]}]}],["$","div",null,{"className":"grid grid-cols-1 gap-3 md:col-span-2 bg-muted p-6 relative","children":[["$","h2",null,{"className":"font-sans font-bold text-primary h-16","children":["$","$L7",null,{"href":"https://www.youtube.com/watch?v=IO5KoE8lKJ0","className":"transition-color no-underline font-bold text-lg line-clamp-2 hover:text-sky-800","dangerouslySetInnerHTML":{"__html":"Was bekommt man für ein 500-€-Ticket bei den Backstreet Boys?"},"target":"_blank"}]}],["$","p",null,{"className":"prose tracking-tighter text-muted-foreground text-sm","children":"28. Dezember 2026"}],["$","p",null,{"className":"h-[4.5rem] bg-muted prose prose-sm line-clamp-4 dark:prose-invert","dangerouslySetInnerHTML":{"__html":"Direkt an der Bühne in Düsseldorf. Und was war mit einem Meet &amp; Greet? Wie viel würdet ihr für so einen Platz ausgeben?\n#BackstreetBoys #Düsseldorf #Konzerttickets #Shorts"}}]]}]]}]
-26:Ta88,Die letzte Buchpost des Jahres! 📚✨
-
-Zum Jahresende sind noch einmal einige wunderschöne Bücher bei mir eingezogen. Außerdem müssen wir mal über KI bei Charakterkarten und beim Schreiben von Büchern sprechen.
-
-Welches Buch würdet ihr zuerst lesen? Und wie steht ihr zum Thema KI in der Buchwelt? Schreibt es mir gerne in die Kommentare. ❤️
-
-📚 Erwähnte Bücher
-
-• Queen of the Mirror – Liz Rosen
-• Thief of Hearts – Liz Rosen
-• Tough Guy – Rachel Reid
-• Atlas – Leonie W.
-• Drawn into the Dark – Ellie Bradon
-• Claimed – Katelyn Erikson
-• Heartstorm – Harley King
-• Culpa Vuestra – Mercedes Ron
-• Zodiac Academy
-
-⏱️ Kapitel
-
-00:00 Die letzte Buchpost des Jahres
-00:19 Queen of the Mirror
-01:54 Tough Guy
-02:44 Atlas
-03:05 Drawn into the Dark
-03:58 Charakterkarten &amp; Special Edition
-05:52 Meine Meinung zu KI bei Charakterkarten
-06:59 Claimed
-07:28 Heartstorm
-08:19 Culpa Vuestra
-09:02 Zodiac Academy
-10:08 KI beim Schreiben
-11:03 Ab ins Bücherregal!
-
-❤️ Hier findet ihr mich
-
-Instagram https://www.instagram.com/antjeswereld/
-Blog https://www.antjeswereld.de/
-
-🐉 dracome | Eigenwerbung
-
-https://dracome.social/
-Registrieren https://dracome.social/create-account
-Bluesky https://bsky.app/profile/dracome.social
-
-#buchpost #booktube 
-
----
-
-🖤 Kanalmitgliedschaft
-Wenn ihr meinen Kanal zusätzlich unterstützen möchtet, könnt ihr Kanalmitglied werden und euch exklusive Vorteile sichern:
-
-https://www.youtube.com/channel/UCDym9OJCRgtQcHgrXm8lPdA/join
-
-📱 Hier findet ihr mich auch
-Instagram – Bücher:  
-https://www.instagram.com/antjeswereld/
-
-Instagram – Beauty &amp; mehr:
-https://www.instagram.com/antjesbeautywereld/
-
-🛍️ Rabattcodes &amp; Links
-Hier findet ihr meine aktuellen Rabattcodes und Links, mit denen ihr bei euren Bestellungen sparen könnt. Bitte beachtet, dass sich Rabattaktionen und Konditionen ändern können.
-
-Unholy Publishing  
-https://i.refs.cc/OX03sQYW  
-10 % Rabatt für euch *
-
-Purish  
-https://purish.com/?ref=antjesbeautywereld&amp;utm_campaign=antjesbeautywereld&amp;utm_content=&amp;utm_medium=affiliates&amp;utm_source=goaffpro&amp;utm_term=7861098 *
-
-YesStyle
-https://ystyle.co/kYQ9  
-Rabattcode: ANTWERELD22 *
-
-📢 Werbung &amp; Transparenz
-
-Werbehinweis: In meinen Videos können Produkte und Marken gezeigt oder genannt werden. Eine entsprechende Werbekennzeichnung erfolgt, wenn sie erforderlich ist.
-
-Affiliate-Links (*):  Einige der verlinkten Shops verwenden Affiliate-Links. Wenn ihr darüber bestellt, erhalte ich möglicherweise eine kleine Provision. Für euch entstehen dadurch keine zusätzlichen Kosten.
-
-Ob und wo ihr etwas kauft, entscheidet ihr natürlich selbst.22:["$","div","dnT4p7m58t8",{"className":"w-full max-w-96 shadow-md shadow-gray-400 dark:shadow-gray-600 justify-self-center lg:justify-self-start xl:justify-self-center xl:hidden","children":[["$","$L7",null,{"href":"https://www.youtube.com/watch?v=dnT4p7m58t8","target":"_blank","children":["$","div",null,{"className":"overflow-hidden w-full h-48 relative","children":["$","$L1f",null,{"src":"https://i.ytimg.com/vi/dnT4p7m58t8/hqdefault.jpg","alt":"YouTube-Video vom Kanal @antjeswereld mit dem Titel Die letzte Buchpost des Jahres! 📚 Mehr Bücher als geplant #holidayswithyoutube","className":"h-full min-h-full min-w-full object-cover object-center","fill":true}]}]}],["$","div",null,{"className":"grid grid-cols-1 gap-3 md:col-span-2 bg-muted p-6 relative","children":[["$","h2",null,{"className":"font-sans font-bold text-primary h-16","children":["$","$L7",null,{"href":"https://www.youtube.com/watch?v=dnT4p7m58t8","className":"transition-color no-underline font-bold text-lg line-clamp-2 hover:text-sky-800","dangerouslySetInnerHTML":{"__html":"Die letzte Buchpost des Jahres! 📚 Mehr Bücher als geplant #holidayswithyoutube"},"target":"_blank"}]}],["$","p",null,{"className":"prose tracking-tighter text-muted-foreground text-sm","children":"27. Dezember 2026"}],["$","p",null,{"className":"h-[4.5rem] bg-muted prose prose-sm line-clamp-4 dark:prose-invert","dangerouslySetInnerHTML":{"__html":"$26"}}]]}]]}]
-23:["$","p",null,{"className":"pt-6 tracking-tighter text-muted-foreground text-center text-sm","children":["Zuletzt aktualisiert am ","29. Dezember 2026, 01:13"," Uhr"]}]
+Ob und wo ihr etwas kauft, entscheidet ihr natürlich selbst.22:["$","div","o2YH2pOXOI0",{"className":"w-full max-w-96 shadow-md shadow-gray-400 dark:shadow-gray-600 justify-self-center lg:justify-self-start xl:justify-self-center xl:hidden","children":[["$","$L7",null,{"href":"https://www.youtube.com/watch?v=o2YH2pOXOI0","target":"_blank","children":["$","div",null,{"className":"overflow-hidden w-full h-48 relative","children":["$","$L1f",null,{"src":"https://i.ytimg.com/vi/o2YH2pOXOI0/hqdefault.jpg","alt":"YouTube-Video vom Kanal @antjeswereld mit dem Titel 10 Bücher für 2026 – Wie viele habe ich geschafft? 📚 #holidayswithyoutube","className":"h-full min-h-full min-w-full object-cover object-center","fill":true}]}]}],["$","div",null,{"className":"grid grid-cols-1 gap-3 md:col-span-2 bg-muted p-6 relative","children":[["$","h2",null,{"className":"font-sans font-bold text-primary h-16","children":["$","$L7",null,{"href":"https://www.youtube.com/watch?v=o2YH2pOXOI0","className":"transition-color no-underline font-bold text-lg line-clamp-2 hover:text-sky-800","dangerouslySetInnerHTML":{"__html":"10 Bücher für 2026 – Wie viele habe ich geschafft? 📚 #holidayswithyoutube"},"target":"_blank"}]}],["$","p",null,{"className":"prose tracking-tighter text-muted-foreground text-sm","children":"28. Dezember 2026"}],["$","p",null,{"className":"h-[4.5rem] bg-muted prose prose-sm line-clamp-4 dark:prose-invert","dangerouslySetInnerHTML":{"__html":"$26"}}]]}]]}]
+23:["$","p",null,{"className":"pt-6 tracking-tighter text-muted-foreground text-center text-sm","children":["Zuletzt aktualisiert am ","29. Dezember 2026, 22:48"," Uhr"]}]
 24:["$","h1",null,{"className":"text-xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-center pb-12 lg:pb-16 mt-16 md:mt-24","children":"Kürzlich veröffentlichte Blog-Beiträge"}]
 17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 27:I[27201,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"IconMark"]
